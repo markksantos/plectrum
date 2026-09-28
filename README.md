@@ -145,6 +145,8 @@ Both are in the **Piece** menu, and both export as MIDI.
 
 ## 🔧 How It Works
 
+> **Write-up:** [Karplus-Strong with tanh saturation never decays: normalise by drive](https://nosleeplab.com/notes/karplus-strong-tanh-feedback-gain) — the buzz bug in the string model, and the maths behind the fix.
+
 ```
 instruments.js   tuning, fret model, timbre, region — the whole roster
        ↓
